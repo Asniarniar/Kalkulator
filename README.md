@@ -10,4 +10,4 @@ Dibuat oleh: Asniar
 
 ## Fitur
 
-- Penjumlahan dan pengurangan
+- Penjumlahan, pengurangan, perkalian, dan pembagian
