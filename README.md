@@ -10,5 +10,5 @@ Dibuat oleh: Asniar
 
 ## Fitur
 
-- Penjumlahan, pengurangan, perkalian, dan pembagian- Perpangkatan
+- Penjumlahan, pengurangan, perkalian, dan pembagian
 - Perpangkatan
